@@ -57,7 +57,7 @@ The repository is sorted into various packages such as `Login`, `Survey`, `Quest
 ![image](https://github.com/Imcool4789/Mini-SurveyMonkey/blob/master/diagrams/Group5_DB_Diagram_John_Warde.png)
 
 ### UML Class Diagram
-![image](https://github.com/Imcool4789/Mini-SurveyMonkey/blob/master/diagrams/Group5_Class_UML_Vis_Kirubakaran.png)
+![image](https://github.com/Imcool4789/Mini-SurveyMonkey/blob/772e571fc2db0acbb9a34085022316b1f59b24e5/diagrams/Group5_Class_UML_Vis_Kirubakaran.png)
 
 
 
