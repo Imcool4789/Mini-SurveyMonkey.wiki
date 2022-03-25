@@ -15,3 +15,8 @@ The Mini-SurveyMonkey Spring Boot application will allow a surveyor to create a 
 - [Milestone 1](https://github.com/Imcool4789/Mini-SurveyMonkey/wiki/Milestone-1)
 - [Milestone 2](https://github.com/Imcool4789/Mini-SurveyMonkey/wiki/Milestone-2)
 - [Milestone 3](https://github.com/Imcool4789/Mini-SurveyMonkey/wiki/Milestone-3)
+
+## Weekly Scrums
+- [Milestone 1 Scrums](https://github.com/Imcool4789/Mini-SurveyMonkey/issues/1)
+- [Milestone 2 Scrums](https://github.com/Imcool4789/Mini-SurveyMonkey/issues/50)
+- [Milestone 3 Scrums]()
