@@ -9,9 +9,9 @@ The Mini-SurveyMonkey Spring Boot application will allow a surveyor to create a 
 
 - [CircleCI](https://circleci.com/gh/Imcool4789/Mini-SurveyMonkey/tree/master) 
 - [Heroku App Link](https://minisurveymonkey.herokuapp.com/)
+- [Kanban Project Board](https://github.com/Imcool4789/Mini-SurveyMonkey/projects/1)
 
 ## Milestones
-
 - [Milestone 1](https://github.com/Imcool4789/Mini-SurveyMonkey/wiki/Milestone-1)
 - [Milestone 2](https://github.com/Imcool4789/Mini-SurveyMonkey/wiki/Milestone-2)
 - [Milestone 3](https://github.com/Imcool4789/Mini-SurveyMonkey/wiki/Milestone-3)
