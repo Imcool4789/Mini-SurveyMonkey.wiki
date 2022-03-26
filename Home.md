@@ -16,12 +16,15 @@ The Mini-SurveyMonkey Spring Boot application will allow a surveyor to create a 
 - [Kanban Project Board](https://github.com/Imcool4789/Mini-SurveyMonkey/projects/1)
 
 ## Milestones
-- Milestone 1
+
+### Milestone 1
   - [Milestone 1 Progress](https://github.com/Imcool4789/Mini-SurveyMonkey/wiki/Milestone-1)
   - [Milestone 1 Scrums](https://github.com/Imcool4789/Mini-SurveyMonkey/issues/1)
-- Milestone 2
+
+### Milestone 2
   - [Milestone 2 Progress](https://github.com/Imcool4789/Mini-SurveyMonkey/wiki/Milestone-2)
   - [Milestone 2 Scrums](https://github.com/Imcool4789/Mini-SurveyMonkey/issues/50)
-- Milestone 3
+
+### Milestone 3
   - [Milestone 3 Progress](https://github.com/Imcool4789/Mini-SurveyMonkey/wiki/Milestone-3)
   - [Milestone 3 Scrums]()
